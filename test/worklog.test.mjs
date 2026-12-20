@@ -5,7 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdtempSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { parseArgs, readCommits, summarize } from '../plugins/client-update/skills/client-update/scripts/worklog.mjs';
+import { parseArgs, readCommits, summarize } from '../skills/client-update/scripts/worklog.mjs';
 
 const repo = mkdtempSync(join(tmpdir(), 'worklog-'));
 const git = (args, date) => execFileSync('git', ['-c', 'user.name=Dev', '-c', 'user.email=dev@example.com', ...args], {

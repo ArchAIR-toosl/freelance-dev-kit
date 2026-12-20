@@ -1,15 +1,15 @@
 {
   "name": "freelance-dev-kit",
   "owner": { "name": "ArchAIR" },
-  "metadata": { "description": "Claude Code skills for the business side of freelance development work." },
+  "metadata": { "description": "Claude Code skills for freelance developers: client updates from git, proposals, and AI visibility checks for client websites." },
   "plugins": [
     {
-      "name": "client-update",
-      "source": "./plugins/client-update",
-      "description": "Turn git history into a plain-English client progress update with an hours estimate.",
-      "version": "1.0.0",
+      "name": "freelance-dev-kit",
+      "source": "./",
+      "description": "Three skills for freelance developers: /client-update (git history to a client progress update with hours), /proposal (job post to a short proposal), /ai-visibility-check (can AI search engines read this website?).",
+      "version": "1.1.0",
       "category": "productivity",
-      "keywords": ["freelance", "client", "report", "git", "worklog"]
+      "keywords": ["freelance", "client", "proposal", "git", "worklog", "ai-visibility", "geo", "llms-txt", "robots-txt"]
     }
   ]
 }
