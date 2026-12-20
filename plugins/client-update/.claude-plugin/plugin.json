@@ -1,0 +1,10 @@
+{
+  "name": "client-update",
+  "description": "Turn git history into a plain-English client progress update with an hours estimate.",
+  "version": "1.0.0",
+  "author": { "name": "ArchAIR" },
+  "homepage": "https://github.com/ArchAIR-toosl/freelance-dev-kit",
+  "repository": "https://github.com/ArchAIR-toosl/freelance-dev-kit",
+  "license": "MIT",
+  "keywords": ["freelance", "client", "report", "git", "worklog"]
+}
